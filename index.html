@@ -3,12 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dezoito Technologies | App Development &amp; Software Testing in Chennai</title>
-  <meta name="description" content="Dezoito Technologies in Chennai builds web and mobile apps and provides software testing for teams preparing to release.">
+<title>Dezoito Technologies | Software Services in Chennai</title>
+  <meta name="description" content="Dezoito Technologies is a Chennai software services company for web and mobile app development, software testing and DevOps.">
   <link rel="canonical" href="https://dezoitotech.in/">
-<link rel="icon" type="image/jpeg" href="230226Logo.jpg" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
 <link rel="apple-touch-icon" href="230226Logo.jpg" />
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -21,8 +20,8 @@
     --accent-dark: #003f8a;
     --text: #0d1424;
     --muted: #5a6580;
-    --font-head: 'Syne', sans-serif;
-    --font-mono: 'DM Mono', monospace;
+    --font-head: system-ui, -apple-system, sans-serif;
+    --font-mono: var(--font-head);
   }
 
   html { scroll-behavior: smooth; }
@@ -31,7 +30,7 @@
     background: var(--bg);
     color: var(--text);
     font-family: var(--font-mono);
-    font-weight: 300;
+    font-weight: 400;
     overflow-x: hidden;
   }
 
@@ -405,14 +404,38 @@
   }
 </style>
 <style>.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:1rem 1.5rem}.hero-actions .seo-inline-link{color:#003f8a}.seo-inline-link{color:inherit;text-decoration:underline;text-underline-offset:.2em}.seo-inline-link:focus-visible{outline:2px solid currentColor;outline-offset:4px}</style>
+<style>
+  nav {position: sticky; padding: .8rem clamp(1rem,5vw,4rem); gap: .6rem 1rem; flex-wrap: wrap;}
+  nav ul {gap: .5rem clamp(.8rem,3vw,2.5rem); flex-wrap: wrap;}
+  .nav-logo-text {font-size: clamp(1.25rem,3.25vw,1.8rem); font-weight: 800;}
+  .nav-logo-text span {color: var(--text);}
+  .nav-logo img {width: 38px; height: 38px;}
+  #home {min-height: 0; padding: clamp(3rem,8vw,6rem) 0; background: var(--surface); border-bottom: 1px solid var(--border);}
+  #home .container, #services .container {width: min(100%, 72rem);}
+  #home h1 {font-size: clamp(2.25rem,6vw,4.6rem); line-height: 1.05; letter-spacing: -.055em; max-width: 20ch; margin: .3em 0;}
+  #home .hero-sub {font-size: clamp(1rem,2.6vw,1.2rem); line-height: 1.55; margin: 0 0 1.35rem;}
+  #services {padding: clamp(2.25rem,6vw,4rem) 0;}
+  #services .section-intro {font-size: 1rem; margin-bottom: 1.3rem;}
+  .services-grid {grid-template-columns: repeat(2,minmax(0,1fr)); gap: .85rem;}
+  .service-card {display: grid; grid-template-columns: auto minmax(0,1fr) auto; gap: .8rem; align-items: start; padding: 1.15rem; color: var(--text); text-decoration: none; border-radius: .8rem;}
+  .service-card:hover,.service-card:focus-visible {transform: none; box-shadow: none; border-color: #003f8a; background: #eaf2ff;}
+  .service-num {position: static; color: #003f8a; background: #e9f2ff; border-radius: .35rem; padding: .18rem .35rem; font-size: .8rem; font-weight: 750; letter-spacing: 0;}
+  .service-title {font-size: 1.1rem; line-height: 1.25; margin: 0 0 .3em;}
+  .service-desc {font-size: .96rem; line-height: 1.55;}
+  .service-arrow {color: #003f8a; font-size: 1.25rem; font-weight: 750;}
+  a:focus-visible,button:focus-visible {outline: 3px solid #003f8a; outline-offset: 3px;}
+  section[id] {scroll-margin-top: 7rem;}
+  @media(max-width:620px){.services-grid {grid-template-columns: 1fr;} .service-card{padding:.9rem;}}
+  @media(prefers-reduced-motion: reduce){html{scroll-behavior: auto} *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
 </head>
 <body>
 
 <!-- NAV -->
 <nav>
   <a href="#home" class="nav-logo">
-    <img src="230226Logo.jpg" alt="Dezoito Technologies Logo" />
-    <span class="nav-logo-text">Dezoito<span>Technologies</span></span>
+    <img src="/favicon.png" alt="" />
+    <span class="nav-logo-text">Dezoito <span>Technologies</span></span>
   </a>
   <ul>
     <li><a href="#home">Home</a></li>
@@ -425,11 +448,10 @@
 <section id="home">
   <div class="container">
     <p class="eyebrow">// Software services · Chennai, India</p>
-    <h1>Web &amp; Mobile App Development <span class="line2">and Software Testing</span></h1>
-    <p class="hero-sub">We build web and mobile apps and test the workflows your customers rely on. Work with us on a new build, a change to an existing app, or a QA pass before release.</p>
+    <h1>Software Development, Testing and DevOps</h1>
+    <p class="hero-sub">We build web and mobile apps, test what matters before launch, and help teams deploy with confidence.</p>
     <div class="hero-actions"><a href="#contact" class="btn">Discuss your project</a><a href="#services" class="seo-inline-link">Explore services</a></div>
   </div>
-  <div class="orb"></div>
 </section>
 
 <!-- SERVICES -->
@@ -439,39 +461,26 @@
     <h2 class="reveal">Our Services</h2>
     <p class="section-intro reveal">We are a small team &mdash; but a sharp one. Every service we offer is backed by engineers who have been in the trenches, not just the boardroom.</p>
     <div class="services-grid">
-
-      <div class="service-card reveal">
-        <span class="service-icon">&#128242;</span>
-        <span class="service-num">01</span>
-        <div class="service-title">Mobile App Development</div>
-        <p class="service-desc">Our developers have hands-on experience crafting mobile experiences that users actually enjoy. We handle everything from wireframe to deployment &mdash; bringing the same care to the smallest interaction as we do to the overall architecture.</p>
-          <p><a class="seo-inline-link" href="/services/mobile-app-development/">Explore mobile app development →</a></p>
-      </div>
-
-      <div class="service-card reveal">
-        <span class="service-icon">&#128187;</span>
-        <span class="service-num">02</span>
-        <div class="service-title">Web App Development</div>
-        <p class="service-desc">We have spent years building web applications across a wide range of industries and problem spaces. That experience means we know what works, what does not, and how to ship clean, maintainable code that stands the test of time.</p>
-          <p><a class="seo-inline-link" href="/services/web-app-development/">Explore web app development →</a></p>
-      </div>
-
-      <div class="service-card reveal">
-        <span class="service-icon">&#129514;</span>
-        <span class="service-num">03</span>
-        <div class="service-title">Software Testing</div>
-        <p class="service-desc">Quality is not an afterthought at Dezoito &mdash; it is part of our DNA. Our experienced QA engineers put your software through its paces with thorough manual and automated testing, so you can ship with confidence and sleep easy after every release.</p>
-          <p><a class="seo-inline-link" href="/services/software-testing/">Explore software testing services →</a></p>
-      </div>
-
-      <div class="service-card reveal">
-        <span class="service-icon">&#9881;</span>
-        <span class="service-num">04</span>
-        <div class="service-title">DevOps</div>
-        <p class="service-desc">Get help with CI/CD, infrastructure and the repetitive steps between code and a reliable release.</p>
-        <p><a class="seo-inline-link" href="/services/devops/">Explore DevOps services →</a></p>
-      </div>
-
+      <a class="service-card" href="/services/mobile-app-development/">
+        <span class="service-num" aria-hidden="true">01</span>
+        <div><h3 class="service-title">Mobile App Development</h3><p class="service-desc">Plan and build a mobile app around the task your users need to finish.</p></div>
+        <span class="service-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="service-card" href="/services/web-app-development/">
+        <span class="service-num" aria-hidden="true">02</span>
+        <div><h3 class="service-title">Web App Development</h3><p class="service-desc">Turn a browser-based workflow into a tool customers or staff can use.</p></div>
+        <span class="service-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="service-card" href="/services/software-testing/">
+        <span class="service-num" aria-hidden="true">03</span>
+        <div><h3 class="service-title">Software Testing</h3><p class="service-desc">Find release risks across your most important web and mobile journeys.</p></div>
+        <span class="service-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="service-card" href="/services/devops/">
+        <span class="service-num" aria-hidden="true">04</span>
+        <div><h3 class="service-title">DevOps</h3><p class="service-desc">Make build, test and deployment steps easier to repeat and recover.</p></div>
+        <span class="service-arrow" aria-hidden="true">→</span>
+      </a>
     </div>
   </div>
 </section>
