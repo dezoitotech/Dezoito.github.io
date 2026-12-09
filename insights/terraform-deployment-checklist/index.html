@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terraform Deployment Checklist: What to Review Before Apply | Dezoito</title>
+  <meta name="description" content="Review Terraform plans for environment, resource replacement, credentials, state, approval and recovery before applying production infrastructure changes.">
+  <link rel="canonical" href="https://dezoitotech.in/insights/terraform-deployment-checklist/">
+  <link rel="icon" type="image/jpeg" href="/230226Logo.jpg">
+  <link rel="stylesheet" href="/assets/qa-pages.css">
+  <meta property="og:title" content="Terraform Deployment Checklist: What to Review Before Apply">
+  <meta property="og:description" content="Review Terraform plans for environment, resource replacement, credentials, state, approval and recovery before applying production infrastructure changes.">
+  <meta property="og:url" content="https://dezoitotech.in/insights/terraform-deployment-checklist/">
+  <meta property="og:type" content="article">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Terraform Deployment Checklist: What to Review Before Apply","description":"Review Terraform plans for environment, resource replacement, credentials, state, approval and recovery before applying production infrastructure changes.","mainEntityOfPage":"https://dezoitotech.in/insights/terraform-deployment-checklist/","author":{"@type":"Organization","name":"Dezoito Technologies","url":"https://dezoitotech.in/"},"publisher":{"@type":"Organization","name":"Dezoito Technologies","url":"https://dezoitotech.in/"}}</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<nav aria-label="Main navigation">
+  <a class="brand" href="/">Dezoito Technologies</a>
+  <div><a href="/#services">Services</a><a href="/#contact">Contact</a></div>
+</nav>
+<main id="content"><article><header class="hero"><p class="eyebrow">Dezoito insights • DevOps</p><h1>Terraform Deployment Checklist: What to Review Before Apply</h1><p class="lede">A plan to update a setting can sometimes propose replacing a resource. Before anyone applies it, check what will be rebuilt, what depends on it and what happens if the rollout stops halfway.</p><p>By Dezoito Technologies</p></header>
+<section><h2>1. Confirm the target environment</h2><p>Verify the cloud account, region, workspace or state backend and exact code revision. A valid plan against the wrong environment is still the wrong deployment.</p></section>
+<section><h2>2. Read additions, updates and replacements separately</h2><p>Have a reviewer inspect the proposed changes. For anything marked for replacement or deletion, check dependent services, downtime and data retention. For example, replacing a database is a different decision from changing a tag.</p></section>
+<section><h2>3. Keep the plan and state restricted</h2><p>Plan files can contain sensitive values. Keep them in an access-controlled system and out of chat or public logs. If you apply a saved plan, use the reviewed artifact for the intended environment and re-plan for review if inputs change.</p></section>
+<section><h2>4. Agree recovery before applying</h2><p>Write down the stop conditions, owner and recovery options. Reverting the configuration won’t necessarily restore data. Verify backups and practice restoring a representative resource in staging before relying on the procedure.</p></section>
+<section><h2>5. Verify what users can do afterward</h2><p>Check the deployed resources and one customer-facing or operational workflow. Record any drift or unexpected result so the next plan starts from a known state.</p></section>
+<section><h2>Frequently asked questions</h2><details><summary>Is a clean Terraform plan enough?</summary><p>No. A plan tells you the proposed infrastructure changes. You still need a reviewed target, appropriate approvals and a check that the service works after the changes.</p></details></section><section><h2>Further reading</h2><ul><li><a href="https://developer.hashicorp.com/terraform/cli/commands/plan">Terraform plan command reference</a></li>
+<li><a href="/insights/ci-cd-release-checks/">What Should Block a Deployment in GitLab CI or Jenkins?</a></li></ul></section>
+<section class="callout"><h2>Need a clearer path to production?</h2><a class="cta" href="/services/devops/">Explore Dezoito’s DevOps services</a></section></article></main>
+<footer><a href="/">Dezoito Technologies</a> <span>Chennai, India</span> <a href="mailto:info@dezoitotech.in">info@dezoitotech.in</a></footer>
+</body>
+</html>

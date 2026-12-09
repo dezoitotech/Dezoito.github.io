@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What Should Block a Deployment in GitLab CI or Jenkins? | Dezoito</title>
+  <meta name="description" content="Pick the right CI/CD release checks and verify that failed, skipped or missing tests cannot accidentally clear a production deployment.">
+  <link rel="canonical" href="https://dezoitotech.in/insights/ci-cd-release-checks/">
+  <link rel="icon" type="image/jpeg" href="/230226Logo.jpg">
+  <link rel="stylesheet" href="/assets/qa-pages.css">
+  <meta property="og:title" content="What Should Block a Deployment in GitLab CI or Jenkins?">
+  <meta property="og:description" content="Pick the right CI/CD release checks and verify that failed, skipped or missing tests cannot accidentally clear a production deployment.">
+  <meta property="og:url" content="https://dezoitotech.in/insights/ci-cd-release-checks/">
+  <meta property="og:type" content="article">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"What Should Block a Deployment in GitLab CI or Jenkins?","description":"Pick the right CI/CD release checks and verify that failed, skipped or missing tests cannot accidentally clear a production deployment.","mainEntityOfPage":"https://dezoitotech.in/insights/ci-cd-release-checks/","author":{"@type":"Organization","name":"Dezoito Technologies","url":"https://dezoitotech.in/"},"publisher":{"@type":"Organization","name":"Dezoito Technologies","url":"https://dezoitotech.in/"}}</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<nav aria-label="Main navigation">
+  <a class="brand" href="/">Dezoito Technologies</a>
+  <div><a href="/#services">Services</a><a href="/#contact">Contact</a></div>
+</nav>
+<main id="content"><article><header class="hero"><p class="eyebrow">Dezoito insights • DevOps</p><h1>What Should Block a Deployment in GitLab CI or Jenkins?</h1><p class="lede">The pipeline is green, but the test summary shows zero tests. Unless the team treats missing test evidence as a failure, a deployment can look approved even though its most important checks never ran.</p><p>By Dezoito Technologies</p></header>
+<section><h2>1. Choose checks around real user actions</h2><p>Run the build and fast unit tests early. Then deploy the release candidate to staging and use a short smoke suite to check the actions your release could break, such as signing in, creating a booking or seeing the confirmation. Keep broader regression and exploratory testing in the release plan.</p></section>
+<section><h2>2. Decide what actually blocks the release</h2><p>GitLab’s JUnit report shows what ran; publishing the report alone does not fail the job. Make sure the required test command returns failure and the deployment depends on it. Jenkins can mark the build unstable after test failures; configure the deployment to respect that status rather than assuming unstable means stopped.</p></section>
+<section><h2>3. Prove the gate fails safely</h2><p>In staging, introduce one deliberate test failure, then try a run with no matching tests or missing reports. Confirm neither is accepted as a pass. Run the green path and record the build or image identifier so the artifact you approved is the one you deploy.</p></section>
+<section><h2>4. Give exceptions an owner</h2><p>A flaky test shouldn’t silently become optional. If the team temporarily overrides a check, record who approved it, what risk remains and when that decision expires.</p></section>
+<section><h2>Frequently asked questions</h2><details><summary>Should every test block deployment?</summary><p>No. Start with a small, reliable set that protects the critical changes. Put slower checks in a separate stage with explicit owners and release criteria.</p></details></section><section><h2>Further reading</h2><ul><li><a href="https://docs.gitlab.com/ci/testing/unit_test_reports/">GitLab unit test reports</a></li>
+<li><a href="https://www.jenkins.io/doc/book/pipeline/jenkinsfile/">Using a Jenkinsfile</a></li>
+<li><a href="/insights/terraform-deployment-checklist/">Terraform Deployment Checklist: What to Review Before Apply</a></li></ul></section>
+<section class="callout"><h2>Need a clearer path to production?</h2><a class="cta" href="/services/devops/">Explore Dezoito’s DevOps services</a></section></article></main>
+<footer><a href="/">Dezoito Technologies</a> <span>Chennai, India</span> <a href="mailto:info@dezoitotech.in">info@dezoitotech.in</a></footer>
+</body>
+</html>
