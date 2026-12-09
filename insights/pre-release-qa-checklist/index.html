@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pre-Release QA Checklist for Web and Mobile Apps | Dezoito</title>
+  <meta name="description" content="Six practical checks before shipping a web or mobile app: critical journeys, recovery, device coverage, regression, bug evidence and the release decision.">
+  <link rel="canonical" href="https://dezoitotech.in/insights/pre-release-qa-checklist/">
+  <link rel="icon" type="image/jpeg" href="/230226Logo.jpg">
+  <link rel="stylesheet" href="/assets/qa-pages.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<nav aria-label="Main navigation">
+  <a class="brand" href="/">Dezoito Technologies</a>
+  <div><a href="/#services">Services</a><a href="/services/software-testing/">Software testing</a><a href="/#contact">Contact</a></div>
+</nav>
+<main id="content">
+<article><header class="hero"><p class="eyebrow">Dezoito insights • Software quality</p><h1>Pre-Release QA Checklist for Web and Mobile Apps</h1><p class="lede">A release can pass every happy-path test and still leave a customer stuck after their payment goes through. Before you ship, agree which failures would make you stop the release. Then spend the most time testing those flows.</p></header>
+<section><h2>1. Pick the journeys you cannot afford to break.</h2><p>List the three to five actions your users most need to complete. For a store, that might be signing in, checking out, seeing the order confirmation and requesting a refund. For each, write down what users should see when it works and what the app should tell them when something fails.</p></section><section><h2>2. Test the interruptions, not just the happy path.</h2><p>Try a slow connection, an expired session and closing the app mid-flow. In a test environment, simulate a payment that completes while the confirmation screen times out. On retry, does the customer see the correct order status, or can the app create a second order? Record what the tester saw and what the system recorded. Those are two different pieces of evidence.</p></section><section><h2>3. Make device coverage a deliberate choice.</h2><p>Use your actual browser and device data when you have it. Cover common devices, a small screen and at least one older version you still support. Check the critical flows with a keyboard on the web, and confirm users can read errors and recover. A list of devices is useful only if you know which flows ran on each.</p></section><section><h2>4. Run targeted regression around the change.</h2><p>Ask what the new feature touches. If checkout changed, check order history, confirmation emails and refunds as well as the new screen. For a short release window, mark the checks that are mandatory and write down what you deliberately did not test.</p></section><section><h2>5. Capture evidence someone else can reproduce.</h2><p>Record the affected build, device or browser, test account type, steps, expected result and actual result. Attach screenshots or logs only after removing personal data and credentials. Say whether it happens every time or only under specific conditions.</p></section><section><h2>6. Make the release decision explicit.</h2><p>Separate problems that block a critical journey from smaller defects the team can accept. Give any accepted risk an owner and a follow-up date. Before release, decide what signal would make you roll back and who will act on it.</p></section><section><h2>Frequently asked questions</h2><details><summary>Is a smoke test enough?</summary><p>A smoke test checks that the build is usable at a basic level. It’s a good starting point, but it won’t cover the risks created by the latest change.</p></details><details><summary>Should all these checks be automated?</summary><p>Start with stable, repeatable checks. Keep a manual pass for unfamiliar flows, confusing messages and interruptions that are easier to explore than to script.</p></details><details><summary>What if we only have a few hours?</summary><p>Test the highest-impact changed journey first, then its failure and recovery paths. Record what remains untested instead of implying the whole app was covered.</p></details></section>
+<section class="callout"><h2>Need a second pair of eyes before your release?</h2><p>Tell us which flows matter most. We can help you define what needs testing before launch.</p><a class="cta" href="/services/software-testing/">Explore Dezoito’s software testing services</a></section></article>
+</main>
+<footer><a href="/">Dezoito Technologies</a> <span>Chennai, India</span> <a href="mailto:info@dezoitotech.in">info@dezoitotech.in</a></footer>
+</body>
+</html>
